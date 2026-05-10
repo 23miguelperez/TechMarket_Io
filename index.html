@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechMarket | Tienda Pro</title>
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="main-layout">
+        <section class="store-section">
+            <header>
+                <h1>TechMarket<span>.io</span></h1>
+                <nav class="filter-bar">
+                    <button class="btn-filter active" onclick="renderProductos('todos')">Todos</button>
+                    <button class="btn-filter" onclick="renderProductos('perifericos')">Periféricos</button>
+                    <button class="btn-filter" onclick="renderProductos('pantallas')">Pantallas</button>
+                    <button class="btn-filter" onclick="renderProductos('ordenadores')">Ordenadores</button>
+                </nav>
+            </header>
+
+            <!-- AQUÍ ES DONDE SE CARGAN LOS PRODUCTOS -->
+            <div id="productos-lista" class="productos-grid"></div>
+
+            <div class="checkout-card">
+                <h3>Finalizar Compra</h3>
+                <form id="form-compra">
+                    <div class="input-group">
+                        <input type="text" id="nombre" placeholder="Nombre completo">
+                        <input type="email" id="email" placeholder="Email (ejemplo@web.com)">
+                    </div>
+                    <div class="input-group">
+                        <input type="password" id="pass" placeholder="Contraseña">
+                        <input type="password" id="pass2" placeholder="Confirmar contraseña">
+                    </div>
+                    <div id="errores" class="error-msg"></div>
+                    <button type="submit" class="btn-pay">Confirmar y Pagar</button>
+                </form>
+            </div>
+        </section>
+
+        <aside class="sidebar">
+            <div class="cart-card">
+                <h3>🛒 Tu Carrito</h3>
+                <ul id="lista-carrito" class="cart-items">
+                    <!-- Se llena con JS -->
+                </ul>
+                <div class="cart-footer">
+                    <span>Total a pagar:</span>
+                    <strong id="total-precio">$0</strong>
+                </div>
+            </div>
+        </aside>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+

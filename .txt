@@ -1,0 +1,10 @@
+RESPUESTAS TECHMARKET – D W ENTORNO CLIENTE – MIGUEL Á. PÉREZ NIETO
+
+11.	Explica brevemente por qué es necesario validar los datos también en el servidor, aunque ya se validen en cliente.
+Validar en el servidor es la única garantía de guardemos los datros correctamente y sea seguro.
+
+12.	Explica qué ocurriría si los productos estuvieran escritos directamente en HTML en lugar de generarse con JavaScript.
+Sería una web estática y difícil de gestionar. Si quieres cambiar un dato tienes que modificar todo el HTML línea por línea. Al generarse en JS solo cambias el dato en un sitio y la interfaz se actualiza sola.
+
+13.	Explica qué ventaja tiene almacenar los datos del carrito en memoria (array) frente a no hacerlo.
+JS puede calcular y el precio total y actualizar la lista de forma instantánea, sin necesitas de recargar la web. Esto facilita que la compra se realice con fluidez.
